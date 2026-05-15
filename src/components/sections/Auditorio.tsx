@@ -6,12 +6,12 @@ import { auditorio } from "@/config/spaces";
 export function Auditorio() {
   return (
     <section id="auditorio" className="py-0">
-      <div className="grid lg:grid-cols-5 min-h-[500px]">
-        <div className="lg:col-span-3 relative overflow-hidden">
-          <ImageSlider images={auditorio.images} alt={auditorio.name} className="h-[350px] lg:h-full" />
+      <div className="grid lg:grid-cols-2 min-h-[420px]">
+        <div className="relative overflow-hidden">
+          <ImageSlider images={auditorio.images} alt={auditorio.name} className="h-[300px] lg:h-full" />
         </div>
 
-        <div className="lg:col-span-2 flex flex-col justify-center px-8 lg:px-12 py-12 lg:py-16">
+        <div className="flex flex-col justify-center px-8 lg:px-12 py-10 lg:py-14">
           <SectionReveal>
             <span className="text-[11px] tracking-[3px] text-uni-purple font-bold uppercase">
               Auditório

@@ -6,8 +6,8 @@ import { salaPrivativa } from "@/config/spaces";
 export function SalaPrivativa() {
   return (
     <section id="sala-privativa" className="py-0">
-      <div className="grid lg:grid-cols-5 min-h-[500px]">
-        <div className="lg:col-span-2 flex flex-col justify-center px-8 lg:px-12 py-12 lg:py-16 order-2 lg:order-1">
+      <div className="grid lg:grid-cols-2 min-h-[420px]">
+        <div className="flex flex-col justify-center px-8 lg:px-12 py-10 lg:py-14 order-2 lg:order-1">
           <SectionReveal>
             <span className="text-[11px] tracking-[3px] text-uni-purple font-bold uppercase">
               {salaPrivativa.name} — {salaPrivativa.capacity}
@@ -40,8 +40,8 @@ export function SalaPrivativa() {
           </SectionReveal>
         </div>
 
-        <div className="lg:col-span-3 relative overflow-hidden order-1 lg:order-2">
-          <ImageSlider images={salaPrivativa.images} alt={salaPrivativa.name} className="h-[350px] lg:h-full" />
+        <div className="relative overflow-hidden order-1 lg:order-2">
+          <ImageSlider images={salaPrivativa.images} alt={salaPrivativa.name} className="h-[300px] lg:h-full" />
         </div>
       </div>
     </section>
