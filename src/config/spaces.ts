@@ -84,16 +84,71 @@ export const salasReuniao: Space[] = [
   },
 ];
 
-export interface ExtraSpace {
-  id: string;
-  name: string;
-  priceLabel: string;
-  image: string;
-}
-
-export const extras: ExtraSpace[] = [
-  { id: "estacoes", name: "Estações Compartilhadas", priceLabel: "A partir de R$ 60 / meio período", image: "/images/estacao-1.png" },
-  { id: "unilife", name: "Sala Uni Life", priceLabel: "A partir de R$ 60/h", image: "/images/unilife-1.jpg" },
-  { id: "cabine", name: "Cabine Acústica", priceLabel: "Inclusa nos planos", image: "/images/cabine-acustica.jpg" },
-  { id: "jogos", name: "Sala de Jogos", priceLabel: "Inclusa para membros", image: "/images/sala-jogos.jpg" },
+export const extras: Space[] = [
+  {
+    id: "estacoes",
+    name: "Estações Compartilhadas",
+    subtitle: "Liberdade para trabalhar. Estrutura para crescer.",
+    capacity: "Flexível",
+    priceLabel: "A partir de R$ 60 / meio período",
+    description: "Estações de trabalho prontas para uso com cadeiras ergonômicas, Wi-Fi de alta velocidade e ambiente corporativo moderno. Day use, meio período ou planos rotativos de 10 e 30 dias.",
+    features: [
+      "Estação de trabalho pronta para uso",
+      "Cadeiras ergonômicas",
+      "Wi-Fi de alta velocidade",
+      "Ambiente climatizado e inspirador",
+      "Networking natural no ecossistema Uni",
+    ],
+    images: ["/images/estacao-1.png"],
+    whatsappMessage: "Olá! Gostaria de saber mais sobre as estações compartilhadas.",
+  },
+  {
+    id: "unilife",
+    name: "Sala Uni Life",
+    subtitle: "Um espaço pensado para cuidar, conectar e transformar.",
+    capacity: "Individual",
+    priceLabel: "A partir de R$ 60/h",
+    description: "Ambiente para atendimentos terapêuticos, sessões individuais e experiências de bem-estar. Iluminação dimerizada, céu estrelado e caixa orgônica integrada.",
+    features: [
+      "Chaise e poltronas confortáveis",
+      "Iluminação dimerizada",
+      "Céu estrelado",
+      "Caixa orgônica integrada",
+      "Ambiente reservado e acolhedor",
+    ],
+    images: ["/images/unilife-1.jpg"],
+    whatsappMessage: "Olá! Gostaria de saber mais sobre a Sala Uni Life.",
+  },
+  {
+    id: "cabine",
+    name: "Cabine Acústica",
+    subtitle: "Privacidade e foco para chamadas e reuniões rápidas.",
+    capacity: "1–2 pessoas",
+    priceLabel: "Inclusa nos planos",
+    description: "Booth acústico com isolamento sonoro para chamadas, videoconferências e momentos de concentração total.",
+    features: [
+      "Isolamento acústico",
+      "Mesa de apoio funcional",
+      "Iluminação dedicada",
+      "Porta de vidro com privacidade",
+    ],
+    images: ["/images/cabine-acustica.jpg"],
+    whatsappMessage: "Olá! Gostaria de saber mais sobre a cabine acústica.",
+  },
+  {
+    id: "jogos",
+    name: "Sala de Jogos",
+    subtitle: "Descompressão que recarrega a criatividade.",
+    capacity: "Livre",
+    priceLabel: "Inclusa para membros",
+    description: "Espaço de descompressão com sinuca, ping-pong e área de convivência. Pausa estratégica para recarregar e voltar com mais energia.",
+    features: [
+      "Mesa de sinuca",
+      "Mesa de ping-pong",
+      "Área de convivência",
+      "Ambiente descontraído",
+    ],
+    images: ["/images/sala-jogos.jpg"],
+    whatsappMessage: "Olá! Gostaria de conhecer a Uni Connect.",
+  },
 ];

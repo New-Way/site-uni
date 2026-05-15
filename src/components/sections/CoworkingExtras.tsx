@@ -1,7 +1,11 @@
+import { useState } from "react";
 import { SectionReveal } from "@/components/shared/SectionReveal";
-import { extras } from "@/config/spaces";
+import { SpaceModal } from "@/components/shared/SpaceModal";
+import { extras, type Space } from "@/config/spaces";
 
 export function CoworkingExtras() {
+  const [selectedSpace, setSelectedSpace] = useState<Space | null>(null);
+
   return (
     <section id="espacos" className="py-20 lg:py-28">
       <div className="container">
@@ -17,19 +21,29 @@ export function CoworkingExtras() {
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mt-12">
           {extras.map((space, i) => (
             <SectionReveal key={space.id} delay={i * 0.08}>
-              <div className="rounded-xl overflow-hidden bg-[rgba(255,255,255,0.03)] border border-[rgba(255,255,255,0.06)] hover:border-uni-purple/20 transition-colors">
+              <button
+                onClick={() => setSelectedSpace(space)}
+                className="group w-full text-left rounded-xl overflow-hidden bg-[rgba(255,255,255,0.03)] border border-[rgba(255,255,255,0.06)] hover:border-uni-purple/30 transition-all duration-300"
+              >
                 <div className="h-[140px] overflow-hidden">
-                  <img src={space.image} alt={space.name} className="w-full h-full object-cover" loading="lazy" />
+                  <img
+                    src={space.images[0]}
+                    alt={space.name}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    loading="lazy"
+                  />
                 </div>
                 <div className="p-4">
                   <h3 className="text-sm font-semibold text-white">{space.name}</h3>
                   <p className="text-gray-400 text-xs mt-1">{space.priceLabel}</p>
                 </div>
-              </div>
+              </button>
             </SectionReveal>
           ))}
         </div>
       </div>
+
+      <SpaceModal space={selectedSpace} open={!!selectedSpace} onClose={() => setSelectedSpace(null)} />
     </section>
   );
 }
