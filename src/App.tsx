@@ -1,7 +1,17 @@
+import { Navbar } from "@/components/layout/Navbar";
+import { Hero } from "@/components/sections/Hero";
+import { Auditorio } from "@/components/sections/Auditorio";
+import { SalaPrivativa } from "@/components/sections/SalaPrivativa";
+
 const App = () => {
   return (
     <div className="min-h-screen bg-uni-dark">
-      <h1 className="text-4xl text-white text-center pt-20">Uni Connect</h1>
+      <Navbar />
+      <main>
+        <Hero />
+        <Auditorio />
+        <SalaPrivativa />
+      </main>
     </div>
   );
 };

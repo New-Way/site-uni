@@ -1,0 +1,50 @@
+import { SectionReveal } from "@/components/shared/SectionReveal";
+import { ImageSlider } from "@/components/shared/ImageSlider";
+import { WhatsAppButton } from "@/components/shared/WhatsAppButton";
+import { auditorio } from "@/config/spaces";
+
+export function Auditorio() {
+  return (
+    <section id="auditorio" className="py-0">
+      <div className="grid lg:grid-cols-5 min-h-[500px]">
+        <div className="lg:col-span-3 relative overflow-hidden">
+          <ImageSlider images={auditorio.images} alt={auditorio.name} className="h-[350px] lg:h-full" />
+        </div>
+
+        <div className="lg:col-span-2 flex flex-col justify-center px-8 lg:px-12 py-12 lg:py-16">
+          <SectionReveal>
+            <span className="text-[11px] tracking-[3px] text-uni-purple font-bold uppercase">
+              {auditorio.name} — {auditorio.capacity}
+            </span>
+
+            <h2 className="mt-4 text-2xl md:text-3xl font-light text-white leading-snug">
+              Onde grandes ideias ganham{" "}
+              <strong className="font-bold text-uni-purple">palco, voz e conexão</strong>.
+            </h2>
+
+            <p className="mt-4 text-gray-400 leading-relaxed">{auditorio.description}</p>
+
+            <ul className="mt-6 space-y-3">
+              {auditorio.features.map((f: string) => (
+                <li key={f} className="flex items-start gap-2.5 text-sm text-gray-300">
+                  <span className="text-uni-purple text-[10px] mt-1">✦</span>
+                  {f}
+                </li>
+              ))}
+            </ul>
+
+            <div className="mt-8 inline-block bg-uni-purple/10 border border-uni-purple/20 rounded-lg px-5 py-3">
+              <span className="text-gray-300 text-sm">A partir de </span>
+              <strong className="text-white text-lg">R$ 1.500</strong>
+              <span className="text-gray-400 text-sm"> / meio período</span>
+            </div>
+
+            <div className="mt-6">
+              <WhatsAppButton message={auditorio.whatsappMessage}>Solicitar orçamento</WhatsAppButton>
+            </div>
+          </SectionReveal>
+        </div>
+      </div>
+    </section>
+  );
+}
