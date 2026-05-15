@@ -3,7 +3,7 @@ import { SectionReveal } from "@/components/shared/SectionReveal";
 import { WhatsAppButton } from "@/components/shared/WhatsAppButton";
 import { whatsappMessages } from "@/config/whatsapp";
 
-const MAPS_EMBED_URL = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3725.6!2d-49.0607!3d-22.3285!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94bf67433cc494a9%3A0xc112d3d46c392721!2sUni%20-%20Muito%20mais%20que%20um%20coworking!5e0!3m2!1spt-BR!2sbr";
+const MAPS_EMBED_URL = "https://maps.google.com/maps?q=Uni+-+Muito+mais+que+um+coworking+Bauru&t=&z=16&ie=UTF8&iwloc=&output=embed";
 const MAPS_DIRECTIONS_URL = "https://www.google.com/maps?rlz=1C5AJCO_enBR1194BR1196&gs_lcrp=EgZjaHJvbWUqBggAEEUYOzIGCAAQRRg7MhEIARAuGAoYCxivARjHARiABDIGCAIQRRg5MgsIAxAAGAoYCxiABDILCAQQABgKGAsYgAQyBwgFEAAY7wUyBwgGEAAY7wUyBwgHEAAY7wUyBwgIEAAY7wXSAQg1MTU2ajBqN6gCALACAA&um=1&ie=UTF-8&fb=1&gl=br&sa=X&geocode=KamUxEM8Z7-UMSctOWzUYxLB&daddr=Av.+Affonso+Jos%C3%A9+Aiello,+694+-+Vila+Avia%C3%A7%C3%A3o,+Bauru+-+SP,+17018-520";
 
 export function Localizacao() {
