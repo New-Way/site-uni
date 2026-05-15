@@ -14,17 +14,19 @@ export const auditorio: Space = {
   id: "auditorio",
   name: "Auditório",
   subtitle: "Onde grandes ideias ganham palco, voz e conexão.",
-  capacity: "Até 90 pessoas",
+  capacity: "Até 130 pessoas",
   priceLabel: "A partir de R$ 1.500 / meio período",
-  description: "Painel de LED, sistema audiovisual completo, iluminação cênica e integração com o Lounge Connect para networking pós-evento.",
+  description: "Painel de LED, sistema audiovisual completo, iluminação cênica e integração com o Lounge Connect para networking pós-evento. Formato Compacto com mesas para até 36 pessoas ou formato Full com até 130 cadeiras.",
   features: [
+    "Formato Compacto — até 36 pessoas em mesas",
+    "Formato Full — até 130 cadeiras",
     "Painel de LED para apresentações de alto impacto",
     "Sistema audiovisual completo",
     "Layout versátil — palestra, workshop, convenção",
     "Lounge Connect integrado para networking",
     "Equipe de suporte dedicada",
   ],
-  images: ["/images/auditorio-1.jpg", "/images/auditorio-2.jpeg", "/images/auditorio-3.jpeg"],
+  images: ["/images/auditorio-1.jpg", "/images/auditorio-2.jpg", "/images/auditorio-3.jpg"],
   whatsappMessage: "Olá! Gostaria de saber mais sobre o Auditório Uni para um evento.",
 };
 
