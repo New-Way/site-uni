@@ -99,7 +99,7 @@ export const extras: Space[] = [
       "Ambiente climatizado e inspirador",
       "Networking natural no ecossistema Uni",
     ],
-    images: ["/images/estacao-1.png"],
+    images: ["/images/estacao-1.png", "/images/estacao-2.png", "/images/estacao-3.png"],
     whatsappMessage: "Olá! Gostaria de saber mais sobre as estações compartilhadas.",
   },
   {

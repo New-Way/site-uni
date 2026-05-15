@@ -10,6 +10,7 @@ const NAV_LINKS = [
   { label: "Auditório", href: "#auditorio" },
   { label: "Reuniões", href: "#reunioes" },
   { label: "Salas Privadas", href: "#sala-privativa" },
+  { label: "Espaço Compartilhado", href: "#espacos" },
   { label: "Localização", href: "#localizacao" },
 ];
 

@@ -1,10 +1,23 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { SectionReveal } from "@/components/shared/SectionReveal";
 import { SpaceModal } from "@/components/shared/SpaceModal";
 import { extras, type Space } from "@/config/spaces";
 
 export function CoworkingExtras() {
   const [selectedSpace, setSelectedSpace] = useState<Space | null>(null);
+
+  useEffect(() => {
+    const handleHash = () => {
+      if (window.location.hash === "#espacos") {
+        const estacoes = extras.find((s) => s.id === "estacoes");
+        if (estacoes) {
+          setTimeout(() => setSelectedSpace(estacoes), 600);
+        }
+      }
+    };
+    window.addEventListener("hashchange", handleHash);
+    return () => window.removeEventListener("hashchange", handleHash);
+  }, []);
 
   return (
     <section id="espacos" className="py-20 lg:py-28">
