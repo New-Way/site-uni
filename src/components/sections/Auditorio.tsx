@@ -6,9 +6,10 @@ import { auditorio } from "@/config/spaces";
 export function Auditorio() {
   return (
     <section id="auditorio" className="py-0">
-      <div className="grid lg:grid-cols-2 min-h-[420px]">
+      <div className="container">
+      <div className="grid lg:grid-cols-2 rounded-2xl overflow-hidden border border-[rgba(255,255,255,0.06)]">
         <div className="relative overflow-hidden">
-          <ImageSlider images={auditorio.images} alt={auditorio.name} className="h-[300px] lg:h-full" />
+          <ImageSlider images={auditorio.images} alt={auditorio.name} className="h-[300px] lg:h-[400px]" />
         </div>
 
         <div className="flex flex-col justify-center px-8 lg:px-12 py-10 lg:py-14">
@@ -58,6 +59,7 @@ export function Auditorio() {
             </div>
           </SectionReveal>
         </div>
+      </div>
       </div>
     </section>
   );
