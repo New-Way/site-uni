@@ -7,11 +7,9 @@ import { useMobile } from "@/hooks/use-mobile";
 import { cn } from "@/lib/utils";
 
 const NAV_LINKS = [
-  { label: "Espaços", href: "#espacos" },
   { label: "Auditório", href: "#auditorio" },
-  { label: "Sala Privativa", href: "#sala-privativa" },
   { label: "Reuniões", href: "#reunioes" },
-  { label: "Ecossistema", href: "#ecossistema" },
+  { label: "Salas Privadas", href: "#sala-privativa" },
   { label: "Localização", href: "#localizacao" },
 ];
 

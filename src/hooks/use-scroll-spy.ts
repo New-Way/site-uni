@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-const SECTIONS = ["espacos", "auditorio", "sala-privativa", "reunioes", "ecossistema", "localizacao"];
+const SECTIONS = ["auditorio", "reunioes", "sala-privativa", "localizacao"];
 
 export function useScrollSpy() {
   const [active, setActive] = useState("");
