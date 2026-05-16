@@ -10,7 +10,7 @@ export function SalasReuniao() {
   const [selectedSpace, setSelectedSpace] = useState<Space | null>(null);
 
   return (
-    <section id="reunioes" className="py-20 lg:py-28">
+    <section id="reunioes" className="py-16 lg:py-20">
       <div className="container">
         <SectionReveal>
           <h2 className="text-3xl md:text-4xl font-light text-white">

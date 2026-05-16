@@ -41,7 +41,7 @@ const EXPERIENCES = [
 
 export function ExperienciasUni() {
   return (
-    <section id="espacos" className="py-20 lg:py-28">
+    <section id="espacos" className="py-12 lg:py-16">
       <div className="container">
         <SectionReveal>
           <div className="text-center max-w-2xl mx-auto mb-4">
@@ -61,8 +61,8 @@ export function ExperienciasUni() {
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5 mt-14">
           {EXPERIENCES.map((exp, i) => (
             <SectionReveal key={exp.name} delay={i * 0.08}>
-              <div className="group rounded-xl overflow-hidden bg-[rgba(255,255,255,0.03)] border border-[rgba(255,255,255,0.06)] hover:border-uni-purple/30 transition-all duration-300">
-                <div className="h-[180px] overflow-hidden">
+              <div className="group rounded-xl overflow-hidden bg-[rgba(255,255,255,0.03)] border border-[rgba(255,255,255,0.06)] hover:border-uni-purple/30 transition-all duration-300 h-full flex flex-col">
+                <div className="h-[180px] overflow-hidden flex-shrink-0">
                   <img
                     src={exp.image}
                     alt={exp.name}
@@ -70,10 +70,10 @@ export function ExperienciasUni() {
                     loading="lazy"
                   />
                 </div>
-                <div className="p-5">
+                <div className="p-5 flex-1 flex flex-col">
                   <p className="text-uni-purple text-xs font-semibold uppercase tracking-wider">{exp.name}</p>
                   <h3 className="text-white font-medium mt-2 leading-snug">{exp.headline}</h3>
-                  <p className="text-gray-500 text-sm mt-2 leading-relaxed">{exp.desc}</p>
+                  <p className="text-gray-500 text-sm mt-2 leading-relaxed flex-1">{exp.desc}</p>
                 </div>
               </div>
             </SectionReveal>
