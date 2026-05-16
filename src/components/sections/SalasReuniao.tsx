@@ -14,10 +14,10 @@ export function SalasReuniao() {
       <div className="container">
         <SectionReveal>
           <h2 className="text-3xl md:text-4xl font-light text-white">
-            Salas de <strong className="font-bold text-uni-purple">reunião</strong>
+            Onde boas ideias viram <strong className="font-bold text-uni-purple">decisões</strong>.
           </h2>
           <p className="mt-3 text-gray-400 max-w-lg">
-            Três opções para cada tipo de encontro. Do alinhamento rápido ao workshop de dia inteiro.
+            Ambientes privativos, bem equipados e prontos para receber do café com cliente à reunião de diretoria. Sem distrações. Com toda a estrutura que uma conversa importante merece.
           </p>
         </SectionReveal>
 

@@ -14,11 +14,13 @@ export function SalaPrivativa() {
             </span>
 
             <h2 className="mt-4 text-2xl md:text-3xl font-light text-white leading-snug">
-              Seu escritório dentro de um{" "}
-              <strong className="font-bold text-uni-purple">ecossistema que impulsiona</strong>.
+              Seu escritório, do jeito que você sempre{" "}
+              <strong className="font-bold text-uni-purple">quis</strong>.
             </h2>
 
-            <p className="mt-4 text-gray-400 leading-relaxed">{salaPrivativa.description}</p>
+            <p className="mt-4 text-gray-400 leading-relaxed">Espaço totalmente equipado para até 24 pessoas, disponível para locação por empresas que querem operar com presença, conforto e identidade.</p>
+
+            <p className="mt-3 text-gray-500 leading-relaxed text-sm">Infraestrutura completa que te permite focar no que realmente importa: crescer.</p>
 
             <ul className="mt-6 space-y-3">
               {salaPrivativa.features.map((f: string) => (

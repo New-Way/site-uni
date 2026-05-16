@@ -28,10 +28,8 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
         >
-          Tudo encontra{" "}
-          <span className="font-semibold text-uni-purple">lugar</span> quando
-          você está no{" "}
-          <span className="font-semibold text-uni-purple">seu</span>.
+          Sabe onde está a sua próxima grande{" "}
+          <span className="font-semibold text-uni-purple">oportunidade</span>?
         </motion.h1>
 
         <motion.p
@@ -40,7 +38,16 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.4 }}
         >
-          Mais que espaço de trabalho. Um ecossistema de impacto e transformação em Bauru.
+          Em pessoas, lugares e conteúdos que você ainda não conhece.
+        </motion.p>
+
+        <motion.p
+          className="mt-4 text-base text-gray-500 max-w-xl mx-auto"
+          initial={{ opacity: 0, y: 24 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.5 }}
+        >
+          Muito mais que um coworking em Bauru. Muito além de um espaço de trabalho.
         </motion.p>
 
         <motion.div

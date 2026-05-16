@@ -13,16 +13,14 @@ export function Auditorio() {
 
         <div className="flex flex-col justify-center px-8 lg:px-12 py-10 lg:py-14">
           <SectionReveal>
-            <span className="text-[11px] tracking-[3px] text-uni-purple font-bold uppercase">
-              Auditório
-            </span>
-
             <h2 className="mt-4 text-2xl md:text-3xl font-light text-white leading-snug">
-              Onde grandes ideias ganham{" "}
-              <strong className="font-bold text-uni-purple">palco, voz e conexão</strong>.
+              Para quem tem algo importante a dizer — e quer ser{" "}
+              <strong className="font-bold text-uni-purple">lembrado por isso</strong>.
             </h2>
 
-            <p className="mt-4 text-gray-400 leading-relaxed">{auditorio.description}</p>
+            <p className="mt-4 text-gray-400 leading-relaxed">Som envolvente, iluminação com LEDs, climatização e estrutura completa para palestras, imersões, cursos e reuniões empresariais.</p>
+
+            <p className="mt-3 text-gray-500 leading-relaxed text-sm">Um espaço feito para transformar conteúdo em experiência. Porque quando o ambiente é à altura da mensagem, o impacto é inevitável.</p>
 
             <div className="mt-4 grid grid-cols-2 gap-3">
               <div className="bg-uni-purple/10 border border-uni-purple/20 rounded-lg px-4 py-3 text-center">
