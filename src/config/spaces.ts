@@ -44,7 +44,7 @@ export const salaPrivativa: Space = {
     "Ar-condicionado dedicado",
     "Armários de apoio + infraestrutura completa",
   ],
-  images: ["/images/privativa-1.png", "/images/privativa-2.jpg"],
+  images: ["/images/privativa-1.jpg", "/images/privativa-2.jpg", "/images/privativa-3.jpg"],
   whatsappMessage: "Olá! Tenho interesse na Sala Privativa. Gostaria de mais informações.",
 };
 
