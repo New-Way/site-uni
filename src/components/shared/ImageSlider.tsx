@@ -38,10 +38,10 @@ export function ImageSlider({ images, alt, className }: Props) {
           ))}
         </div>
       </div>
-      <button onClick={prev} className="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/60 backdrop-blur-sm border border-white/20 text-white flex items-center justify-center hover:bg-uni-purple/80 transition-all" aria-label="Anterior">
+      <button onClick={prev} className="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-whatsapp/80 backdrop-blur-sm text-white flex items-center justify-center hover:bg-whatsapp transition-all" aria-label="Anterior">
         <ChevronLeft size={20} />
       </button>
-      <button onClick={next} className="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/60 backdrop-blur-sm border border-white/20 text-white flex items-center justify-center hover:bg-uni-purple/80 transition-all" aria-label="Próximo">
+      <button onClick={next} className="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-whatsapp/80 backdrop-blur-sm text-white flex items-center justify-center hover:bg-whatsapp transition-all" aria-label="Próximo">
         <ChevronRight size={20} />
       </button>
       <div className="absolute bottom-3 left-1/2 -translate-x-1/2 flex gap-2 bg-black/40 backdrop-blur-sm rounded-full px-3 py-1.5">
