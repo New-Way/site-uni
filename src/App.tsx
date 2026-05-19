@@ -10,6 +10,8 @@ import { ExperienciasUni } from "@/components/sections/ExperienciasUni";
 import { Servicos } from "@/components/sections/Servicos";
 import { Localizacao } from "@/components/sections/Localizacao";
 import { CTAFinal } from "@/components/sections/CTAFinal";
+import { Privacidade } from "@/components/sections/Privacidade";
+import { Termos } from "@/components/sections/Termos";
 import { WhatsAppSticky } from "@/components/shared/WhatsAppSticky";
 
 const App = () => {
@@ -27,6 +29,8 @@ const App = () => {
         <Servicos />
         <Localizacao />
         <CTAFinal />
+        <Privacidade />
+        <Termos />
       </main>
       <Footer />
       <WhatsAppSticky />
