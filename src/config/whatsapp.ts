@@ -1,4 +1,4 @@
-const WHATSAPP_NUMBER = import.meta.env.VITE_WHATSAPP_NUMBER || "";
+const WHATSAPP_NUMBER = import.meta.env.VITE_WHATSAPP_NUMBER || "5514981505034";
 
 export function whatsappUrl(message: string): string {
   const encoded = encodeURIComponent(message);
