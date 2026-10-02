@@ -4,6 +4,7 @@ export interface Space {
   subtitle: string;
   capacity: string;
   priceLabel: string;
+  prices?: { label: string; value: string }[];
   description: string;
   features: string[];
   images: string[];
@@ -14,12 +15,12 @@ export const auditorio: Space = {
   id: "auditorio",
   name: "Auditório",
   subtitle: "Onde grandes ideias ganham palco, voz e conexão.",
-  capacity: "Até 130 pessoas",
-  priceLabel: "A partir de R$ 1.500 / meio período",
-  description: "Painel de LED, sistema audiovisual completo, iluminação cênica e integração com o Lounge Connect para networking pós-evento. Formato Compacto com mesas para até 36 pessoas ou formato Full com até 130 cadeiras.",
+  capacity: "Até 120 pessoas",
+  priceLabel: "A partir de R$ 1.600 / 4 horas",
+  description: "Painel de LED, sistema audiovisual completo, iluminação cênica e integração com o Lounge Connect para networking pós-evento. Formato Compacto com mesas para até 36 pessoas ou formato Full com até 120 cadeiras.",
   features: [
     "Formato Compacto — até 36 pessoas em mesas",
-    "Formato Full — até 130 cadeiras",
+    "Formato Full — até 120 cadeiras",
     "Painel de LED para apresentações de alto impacto",
     "Sistema audiovisual completo",
     "Layout versátil — palestra, workshop, convenção",
@@ -53,8 +54,13 @@ export const salasReuniao: Space[] = [
     id: "handybot",
     name: "Sala Handybot",
     subtitle: "O espaço ideal para ideias que crescem quando compartilhadas.",
-    capacity: "Até 13 pessoas",
-    priceLabel: "A partir de R$ 120/h",
+    capacity: "Até 14 pessoas",
+    priceLabel: "A partir de R$ 150/h",
+    prices: [
+      { label: "Hora", value: "R$ 150" },
+      { label: "Período (4h)", value: "R$ 525" },
+      { label: "Diária (8h)", value: "R$ 1.030" },
+    ],
     description: "Ideal para workshops, treinamentos, brainstormings e apresentações com equipes maiores.",
     features: ["Ambiente climatizado", "Wi-Fi de alta velocidade", "Mesa ampla e confortável", "Iluminação agradável", "Ambiente reservado e silencioso"],
     images: ["/images/handybot-1.jpg", "/images/handybot-2.png"],
@@ -65,7 +71,12 @@ export const salasReuniao: Space[] = [
     name: "Sala Dimi",
     subtitle: "Onde estratégia, conexão e boas decisões encontram o ambiente certo.",
     capacity: "Até 7 pessoas",
-    priceLabel: "A partir de R$ 80/h",
+    priceLabel: "A partir de R$ 100/h",
+    prices: [
+      { label: "Hora", value: "R$ 100" },
+      { label: "Período (4h)", value: "R$ 350" },
+      { label: "Diária (8h)", value: "R$ 690" },
+    ],
     description: "Reuniões executivas, alinhamentos de equipe, mentorias e fechamentos comerciais.",
     features: ["Ambiente climatizado", "Wi-Fi de alta velocidade", "Mesa de reunião confortável", "Poltronas ergonômicas", "Fácil acesso e estacionamento"],
     images: ["/images/dimi-1.jpg", "/images/dimi-2.jpg"],
@@ -76,7 +87,12 @@ export const salasReuniao: Space[] = [
     name: "Sala Beaze",
     subtitle: "Onde boas conversas se transformam em grandes decisões.",
     capacity: "Até 7 pessoas",
-    priceLabel: "A partir de R$ 80/h",
+    priceLabel: "A partir de R$ 100/h",
+    prices: [
+      { label: "Hora", value: "R$ 100" },
+      { label: "Período (4h)", value: "R$ 350" },
+      { label: "Diária (8h)", value: "R$ 690" },
+    ],
     description: "Encontros estratégicos, mentorias, planejamentos e atendimento a clientes.",
     features: ["Ambiente climatizado", "Wi-Fi de alta velocidade", "Mesa de reunião confortável", "Cadeiras ergonômicas", "Ambiente reservado e silencioso"],
     images: ["/images/beaze-1.jpg", "/images/beaze-2.png", "/images/beaze-3.png"],
@@ -90,8 +106,8 @@ export const extras: Space[] = [
     name: "Estações Compartilhadas",
     subtitle: "Liberdade para trabalhar. Estrutura para crescer.",
     capacity: "Flexível",
-    priceLabel: "A partir de R$ 60 / meio período",
-    description: "Estações de trabalho prontas para uso com cadeiras ergonômicas, Wi-Fi de alta velocidade e ambiente corporativo moderno. Day use, meio período ou planos rotativos de 10 e 30 dias.",
+    priceLabel: "A partir de R$ 335 / mês",
+    description: "Estações de trabalho prontas para uso com cadeiras ergonômicas, Wi-Fi de alta velocidade e ambiente corporativo moderno. Day use de 4 ou 8 horas, ou planos mensais de 10 dias, 12 dias e uso ilimitado.",
     features: [
       "Estação de trabalho pronta para uso",
       "Cadeiras ergonômicas",
@@ -107,7 +123,12 @@ export const extras: Space[] = [
     name: "Sala Uni Life",
     subtitle: "Um espaço pensado para cuidar, conectar e transformar.",
     capacity: "Individual",
-    priceLabel: "A partir de R$ 60/h",
+    priceLabel: "A partir de R$ 80/h",
+    prices: [
+      { label: "Hora", value: "R$ 80" },
+      { label: "Período (4h)", value: "R$ 280" },
+      { label: "Diária (8h)", value: "R$ 550" },
+    ],
     description: "Ambiente para atendimentos terapêuticos, sessões individuais e experiências de bem-estar. Iluminação dimerizada, céu estrelado e caixa orgônica integrada.",
     features: [
       "Chaise e poltronas confortáveis",

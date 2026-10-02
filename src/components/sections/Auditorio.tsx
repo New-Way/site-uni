@@ -29,7 +29,7 @@ export function Auditorio() {
                 <p className="text-uni-purple text-[10px] font-semibold mt-1">FORMATO COMPACTO</p>
               </div>
               <div className="bg-uni-purple/10 border border-uni-purple/20 rounded-lg px-4 py-3 text-center">
-                <p className="text-white font-bold text-lg">130</p>
+                <p className="text-white font-bold text-lg">120</p>
                 <p className="text-gray-400 text-xs">cadeiras</p>
                 <p className="text-uni-purple text-[10px] font-semibold mt-1">FORMATO FULL</p>
               </div>
@@ -45,11 +45,19 @@ export function Auditorio() {
               ))}
             </ul>
 
-            <div className="mt-8 inline-block bg-uni-purple/10 border border-uni-purple/20 rounded-lg px-5 py-3">
-              <span className="text-gray-300 text-sm">A partir de </span>
-              <strong className="text-white text-lg">R$ 1.500</strong>
-              <span className="text-gray-400 text-sm"> / meio período</span>
+            <div className="mt-8 grid grid-cols-2 gap-3">
+              <div className="bg-uni-purple/10 border border-uni-purple/20 rounded-lg px-4 py-3">
+                <p className="text-uni-purple text-[10px] font-semibold">SEGUNDA A QUINTA</p>
+                <p className="mt-2 flex justify-between text-sm"><span className="text-gray-400">4 horas</span><strong className="text-white">R$ 1.600</strong></p>
+                <p className="mt-1 flex justify-between text-sm"><span className="text-gray-400">8 horas (diária)</span><strong className="text-white">R$ 2.500</strong></p>
+              </div>
+              <div className="bg-uni-purple/10 border border-uni-purple/20 rounded-lg px-4 py-3">
+                <p className="text-uni-purple text-[10px] font-semibold">SEXTA A DOMINGO</p>
+                <p className="mt-2 flex justify-between text-sm"><span className="text-gray-400">4 horas</span><strong className="text-white">R$ 1.900</strong></p>
+                <p className="mt-1 flex justify-between text-sm"><span className="text-gray-400">8 horas (diária)</span><strong className="text-white">R$ 3.000</strong></p>
+              </div>
             </div>
+            <p className="mt-2 text-gray-500 text-xs">Hora extra: R$ 300. Sexta após 17h, sábado e domingo: some R$ 200 à diária.</p>
 
             <div className="mt-6">
               <WhatsAppButton message={auditorio.whatsappMessage}>Solicitar orçamento</WhatsAppButton>

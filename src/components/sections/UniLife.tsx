@@ -39,9 +39,10 @@ export function UniLife() {
 
             <div className="mt-8 inline-block bg-uni-purple/10 border border-uni-purple/20 rounded-lg px-5 py-3">
               <span className="text-gray-300 text-sm">A partir de </span>
-              <strong className="text-white text-lg">R$ 60</strong>
+              <strong className="text-white text-lg">R$ 80</strong>
               <span className="text-gray-400 text-sm"> / hora</span>
             </div>
+            <p className="mt-2 text-gray-500 text-xs">Período (4h): R$ 280 · Diária (8h): R$ 550</p>
 
             <div className="mt-6">
               <WhatsAppButton message="Olá! Gostaria de saber mais sobre a Sala Uni Life.">Conhecer a Uni Life</WhatsAppButton>

@@ -32,6 +32,16 @@ export function SpaceModal({ space, open, onClose }: Props) {
               </li>
             ))}
           </ul>
+          {space.prices && (
+            <div className="mt-5 grid grid-cols-3 gap-3">
+              {space.prices.map((p) => (
+                <div key={p.label} className="bg-uni-purple/10 border border-uni-purple/20 rounded-lg px-3 py-2 text-center">
+                  <p className="text-gray-400 text-xs">{p.label}</p>
+                  <strong className="text-white">{p.value}</strong>
+                </div>
+              ))}
+            </div>
+          )}
           <div className="mt-6 flex items-center justify-between">
             <div className="bg-uni-purple/10 border border-uni-purple/20 rounded-lg px-4 py-2">
               <strong className="text-white">{space.priceLabel}</strong>
