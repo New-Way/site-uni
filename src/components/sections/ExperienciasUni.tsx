@@ -1,16 +1,14 @@
 import { SectionReveal } from "@/components/shared/SectionReveal";
 
-const EXPERIENCES: { name: string; headline: string; desc: string; image: string; prices?: string[] }[] = [
+const EXPERIENCES: { name: string; headline: string; desc: string; image: string; prices?: { label: string; value: string }[] }[] = [
   {
     name: "Estações Compartilhadas",
     headline: "Seu lugar de trabalho, sem o peso de um escritório fixo.",
     desc: "Estações confortáveis, internet de qualidade e um ambiente que inspira. Chegou, se conectou, expandiu. Simples assim — e muito melhor do que em casa.",
     image: "/images/estacao-1.png",
     prices: [
-      "Plano cheio (uso ilimitado): R$ 600/mês — inclui horas de sala de reunião e 10 impressões",
-      "12 dias (3x por semana): R$ 400/mês",
-      "10 dias (uso reduzido): R$ 335/mês",
-      "Day use por pessoa: R$ 70 (4h) · R$ 120 (8h)",
+      { label: "Planos mensais", value: "R$ 335 / mês" },
+      { label: "Day use", value: "R$ 70 / 4 horas" },
     ],
   },
   {
@@ -83,7 +81,10 @@ export function ExperienciasUni() {
                   {exp.prices && (
                     <ul className="mt-3 space-y-1">
                       {exp.prices.map((p) => (
-                        <li key={p} className="text-gray-300 text-xs">{p}</li>
+                        <li key={p.label} className="text-sm">
+                          <span className="text-gray-500">{p.label} a partir de </span>
+                          <strong className="text-white">{p.value}</strong>
+                        </li>
                       ))}
                     </ul>
                   )}

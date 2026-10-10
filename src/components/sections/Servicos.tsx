@@ -29,7 +29,7 @@ export function Servicos() {
                 <Car size={20} className="text-uni-purple" strokeWidth={1.5} />
                 <h3 className="text-white font-semibold">Estacionamento</h3>
               </div>
-              <p className="text-gray-500 text-sm">Estacionamento de apoio disponível para clientes e visitantes da Uni Connect. Vaga Select, estacionamento exclusivo: R$ 300/mês.</p>
+              <p className="text-gray-500 text-sm">Estacionamento de apoio disponível para clientes e visitantes da Uni Connect. Vaga Select (estacionamento exclusivo) a partir de R$ 300/mês.</p>
             </div>
           </SectionReveal>
           <SectionReveal delay={0.3}>

@@ -4,7 +4,6 @@ export interface Space {
   subtitle: string;
   capacity: string;
   priceLabel: string;
-  prices?: { label: string; value: string }[];
   description: string;
   features: string[];
   images: string[];
@@ -56,11 +55,6 @@ export const salasReuniao: Space[] = [
     subtitle: "O espaço ideal para ideias que crescem quando compartilhadas.",
     capacity: "Até 14 pessoas",
     priceLabel: "A partir de R$ 150/h",
-    prices: [
-      { label: "Hora", value: "R$ 150" },
-      { label: "Período (4h)", value: "R$ 525" },
-      { label: "Diária (8h)", value: "R$ 1.030" },
-    ],
     description: "Ideal para workshops, treinamentos, brainstormings e apresentações com equipes maiores.",
     features: ["Ambiente climatizado", "Wi-Fi de alta velocidade", "Mesa ampla e confortável", "Iluminação agradável", "Ambiente reservado e silencioso"],
     images: ["/images/handybot-1.jpg", "/images/handybot-2.png"],
@@ -72,11 +66,6 @@ export const salasReuniao: Space[] = [
     subtitle: "Onde estratégia, conexão e boas decisões encontram o ambiente certo.",
     capacity: "Até 7 pessoas",
     priceLabel: "A partir de R$ 100/h",
-    prices: [
-      { label: "Hora", value: "R$ 100" },
-      { label: "Período (4h)", value: "R$ 350" },
-      { label: "Diária (8h)", value: "R$ 690" },
-    ],
     description: "Reuniões executivas, alinhamentos de equipe, mentorias e fechamentos comerciais.",
     features: ["Ambiente climatizado", "Wi-Fi de alta velocidade", "Mesa de reunião confortável", "Poltronas ergonômicas", "Fácil acesso e estacionamento"],
     images: ["/images/dimi-1.jpg", "/images/dimi-2.jpg"],
@@ -88,11 +77,6 @@ export const salasReuniao: Space[] = [
     subtitle: "Onde boas conversas se transformam em grandes decisões.",
     capacity: "Até 7 pessoas",
     priceLabel: "A partir de R$ 100/h",
-    prices: [
-      { label: "Hora", value: "R$ 100" },
-      { label: "Período (4h)", value: "R$ 350" },
-      { label: "Diária (8h)", value: "R$ 690" },
-    ],
     description: "Encontros estratégicos, mentorias, planejamentos e atendimento a clientes.",
     features: ["Ambiente climatizado", "Wi-Fi de alta velocidade", "Mesa de reunião confortável", "Cadeiras ergonômicas", "Ambiente reservado e silencioso"],
     images: ["/images/beaze-1.jpg", "/images/beaze-2.png", "/images/beaze-3.png"],
@@ -124,11 +108,6 @@ export const extras: Space[] = [
     subtitle: "Um espaço pensado para cuidar, conectar e transformar.",
     capacity: "Individual",
     priceLabel: "A partir de R$ 80/h",
-    prices: [
-      { label: "Hora", value: "R$ 80" },
-      { label: "Período (4h)", value: "R$ 280" },
-      { label: "Diária (8h)", value: "R$ 550" },
-    ],
     description: "Ambiente para atendimentos terapêuticos, sessões individuais e experiências de bem-estar. Iluminação dimerizada, céu estrelado e caixa orgônica integrada.",
     features: [
       "Chaise e poltronas confortáveis",
